@@ -1,0 +1,193 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 920" width="1280" height="920">
+  <defs>
+    <style>
+      .title { font: 700 26px "Microsoft YaHei","PingFang SC","Noto Sans SC",sans-serif; fill: #1a2332; }
+      .subtitle { font: 400 13px "Microsoft YaHei","PingFang SC","Noto Sans SC",sans-serif; fill: #5a6577; }
+      .sec { font: 700 14px "Microsoft YaHei","PingFang SC","Noto Sans SC",sans-serif; fill: #1a2332; }
+      .h { font: 700 12px "Microsoft YaHei","PingFang SC","Noto Sans SC",sans-serif; fill: #1a2332; }
+      .ts { font: 400 11px "Microsoft YaHei","PingFang SC","Noto Sans SC",sans-serif; fill: #4a5568; }
+      .tw { font: 700 12px "Microsoft YaHei","PingFang SC","Noto Sans SC",sans-serif; fill: #ffffff; }
+      .tm { font: 600 11px "Microsoft YaHei","PingFang SC","Noto Sans SC",sans-serif; fill: #ffffff; }
+      .arrow { font: 400 11px "Microsoft YaHei","PingFang SC","Noto Sans SC",sans-serif; fill: #5a6577; }
+    </style>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#5a6577"/>
+    </marker>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#2b6cb0"/>
+    </marker>
+    <marker id="arrow-teal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#0d7377"/>
+    </marker>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f7f9fc"/>
+      <stop offset="100%" stop-color="#eef2f7"/>
+    </linearGradient>
+    <linearGradient id="g-tutor" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2b6cb0"/>
+      <stop offset="100%" stop-color="#1a4f8a"/>
+    </linearGradient>
+    <linearGradient id="g-sim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0d7377"/>
+      <stop offset="100%" stop-color="#095456"/>
+    </linearGradient>
+    <linearGradient id="g-query" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#b45309"/>
+      <stop offset="100%" stop-color="#92400e"/>
+    </linearGradient>
+    <filter id="shadow" x="-5%" y="-5%" width="110%" height="115%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#1a2332" flood-opacity="0.08"/>
+    </filter>
+  </defs>
+
+  <rect width="1280" height="920" fill="url(#bg)"/>
+
+  <text x="640" y="42" text-anchor="middle" class="title">经验驱动的个性化教学对话系统·整体框架</text>
+  <text x="640" y="66" text-anchor="middle" class="subtitle">在线师生交互校准·门控分流训练·离线自博弈补训</text>
+
+  <rect x="40" y="88" width="1200" height="118" rx="12" fill="#ffffff" stroke="#d0d7e2" stroke-width="1.5" filter="url(#shadow)"/>
+  <text x="56" y="112" class="sec">① 三大核心模块</text>
+
+  <rect x="56" y="126" width="360" height="64" rx="10" fill="url(#g-tutor)"/>
+  <text x="236" y="150" text-anchor="middle" class="tw">对话系统 π_tutor</text>
+  <text x="236" y="172" text-anchor="middle" class="tm">输入：历史 h · 问题 q · 状态 ẑ  →  输出教学回复 a_t</text>
+
+  <rect x="440" y="126" width="360" height="64" rx="10" fill="url(#g-sim)"/>
+  <text x="620" y="150" text-anchor="middle" class="tw">学生模拟器 π_sim(z)</text>
+  <text x="620" y="172" text-anchor="middle" class="tm">画像/状态估计 + 条件生成  →  模拟回复 û</text>
+
+  <rect x="824" y="126" width="396" height="64" rx="10" fill="url(#g-query)"/>
+  <text x="1022" y="150" text-anchor="middle" class="tw">查询生成系统 π_query</text>
+  <text x="1022" y="172" text-anchor="middle" class="tm">按状态 z 生成自博弈 query（薄弱点 / 难度 / 场景）</text>
+
+  <rect x="40" y="226" width="620" height="280" rx="12" fill="#ffffff" stroke="#d0d7e2" stroke-width="1.5" filter="url(#shadow)"/>
+  <rect x="40" y="226" width="620" height="36" rx="12" fill="#e8f0fe"/>
+  <rect x="40" y="248" width="620" height="14" fill="#e8f0fe"/>
+  <text x="56" y="250" class="sec">② A. 在线师生交互（Human-in-the-Loop）</text>
+
+  <rect x="70" y="290" width="100" height="48" rx="8" fill="#edf2f7" stroke="#a0aec0" stroke-width="1.5"/>
+  <text x="120" y="310" text-anchor="middle" class="h">真实学生</text>
+  <text x="120" y="328" text-anchor="middle" class="ts">提问 q / 回复 u</text>
+
+  <rect x="250" y="280" width="130" height="44" rx="8" fill="#2b6cb0"/>
+  <text x="315" y="307" text-anchor="middle" class="tw">π_tutor → a_t</text>
+
+  <rect x="460" y="280" width="110" height="44" rx="8" fill="#edf2f7" stroke="#a0aec0" stroke-width="1.5"/>
+  <text x="515" y="307" text-anchor="middle" class="h">学生可见</text>
+
+  <line x1="170" y1="314" x2="248" y2="302" stroke="#5a6577" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <text x="200" y="295" class="arrow">query</text>
+  <line x1="380" y1="302" x2="458" y2="302" stroke="#2b6cb0" stroke-width="1.5" marker-end="url(#arrow-blue)"/>
+  <text x="410" y="295" class="arrow">a_t</text>
+
+  <rect x="250" y="360" width="130" height="44" rx="8" fill="#0d7377"/>
+  <text x="315" y="387" text-anchor="middle" class="tw">π_sim → û</text>
+  <text x="188" y="355" class="arrow">同步（不可见）</text>
+  <line x1="315" y1="324" x2="315" y2="358" stroke="#0d7377" stroke-width="1.5" marker-end="url(#arrow-teal)"/>
+
+  <rect x="430" y="355" width="170" height="70" rx="8" fill="#fff7ed" stroke="#c2410c" stroke-width="1.5"/>
+  <text x="515" y="378" text-anchor="middle" class="h">比较器 / 门控</text>
+  <text x="515" y="396" text-anchor="middle" class="ts">距离 d(u, û)</text>
+  <text x="515" y="412" text-anchor="middle" class="ts">态度 a ∈ {+, 0, −}</text>
+
+  <line x1="380" y1="382" x2="428" y2="382" stroke="#0d7377" stroke-width="1.5" marker-end="url(#arrow-teal)"/>
+  <path d="M 515 324 L 515 353" fill="none" stroke="#5a6577" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <text x="545" y="340" class="arrow">真实 u</text>
+
+  <text x="70" y="460" class="ts">流程：Tutor 回复 → 同步模拟 û → 等待真实 u → 计算 d 与 a → 进入 Case 门控 → 异步训练</text>
+  <text x="70" y="480" class="ts">信号：d 低 = 模拟接近真人；a=+ 满意 / a=− 不满意</text>
+
+  <rect x="680" y="226" width="560" height="280" rx="12" fill="#ffffff" stroke="#d0d7e2" stroke-width="1.5" filter="url(#shadow)"/>
+  <rect x="680" y="226" width="560" height="36" rx="12" fill="#fef3c7"/>
+  <rect x="680" y="248" width="560" height="14" fill="#fef3c7"/>
+  <text x="696" y="250" class="sec">③ C. 离线经验环（校准后启用）</text>
+
+  <rect x="710" y="290" width="120" height="52" rx="8" fill="#b45309"/>
+  <text x="770" y="312" text-anchor="middle" class="tw">π_query(z)</text>
+  <text x="770" y="330" text-anchor="middle" class="tm">生成 query</text>
+
+  <rect x="880" y="290" width="140" height="52" rx="8" fill="#2b6cb0"/>
+  <text x="950" y="312" text-anchor="middle" class="tw">Tutor ↔ Sim</text>
+  <text x="950" y="330" text-anchor="middle" class="tm">多轮 rollout</text>
+
+  <rect x="1070" y="290" width="140" height="52" rx="8" fill="#7c3aed"/>
+  <text x="1140" y="312" text-anchor="middle" class="tw">偏好构建</text>
+  <text x="1140" y="330" text-anchor="middle" class="tm">学习/参与/规范</text>
+
+  <line x1="830" y1="316" x2="878" y2="316" stroke="#5a6577" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <line x1="1020" y1="316" x2="1068" y2="316" stroke="#5a6577" stroke-width="1.5" marker-end="url(#arrow)"/>
+
+  <rect x="760" y="380" width="400" height="90" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="960" y="408" text-anchor="middle" class="h">更新策略（门控允许时）</text>
+  <text x="960" y="430" text-anchor="middle" class="ts">• 用偏好对 DPO / KTO / IPO 更新 π_tutor</text>
+  <text x="960" y="450" text-anchor="middle" class="ts">• π_sim 主要以真实用户缓冲更新；real/sim 混批</text>
+
+  <text x="700" y="492" class="ts">前提：模拟器已校准（滑动窗口 d &lt; τ_d），否则禁止大规模自博弈训 Tutor</text>
+
+  <path d="M 660 366 L 680 366" stroke="#b45309" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#arrow)"/>
+
+  <rect x="40" y="526" width="1200" height="360" rx="12" fill="#ffffff" stroke="#d0d7e2" stroke-width="1.5" filter="url(#shadow)"/>
+  <rect x="40" y="526" width="1200" height="36" rx="12" fill="#ecfdf5"/>
+  <rect x="40" y="548" width="1200" height="14" fill="#ecfdf5"/>
+  <text x="56" y="550" class="sec">④ B. 分歧门控：四种回复情形与训练手段</text>
+
+  <rect x="56" y="580" width="280" height="280" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/>
+<rect x="56" y="580" width="280" height="42" rx="10" fill="#dc2626"/>
+<rect x="56" y="608" width="280" height="14" fill="#dc2626"/>
+<text x="196" y="606" text-anchor="middle" class="tw">Case 1　d 低 · a = −</text>
+<text x="70" y="648" class="h">诊断：Sim 准，Tutor 差</text>
+<text x="70" y="672" class="ts">主更新：对话系统 Tutor</text>
+<text x="70" y="696" class="ts">自博弈训 Tutor：允许 ✓</text>
+<line x1="70" y1="710" x2="320" y2="710" stroke="#dc2626" stroke-opacity="0.25" stroke-width="1"/>
+<text x="70" y="734" class="h">训练手段</text>
+<text x="70" y="756" class="ts">• 构造偏好对 (a_w, a_l)</text>
+<text x="70" y="776" class="ts">• DPO / KTO / IPO 优化 Tutor</text>
+<text x="70" y="796" class="ts">• 学习相关奖励（理解/参与）</text>
+<text x="70" y="816" class="ts">• 真实负反馈 + 自博弈混批</text>
+<text x="70" y="836" class="ts">• 冻结或慢更新 Sim</text>
+  <rect x="352" y="580" width="280" height="280" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+<rect x="352" y="580" width="280" height="42" rx="10" fill="#2563eb"/>
+<rect x="352" y="608" width="280" height="14" fill="#2563eb"/>
+<text x="492" y="606" text-anchor="middle" class="tw">Case 2　d 高 · a = +</text>
+<text x="366" y="648" class="h">诊断：用户满意，Sim 漂</text>
+<text x="366" y="672" class="ts">主更新：模拟器 Sim（轻量）</text>
+<text x="366" y="696" class="ts">自博弈训 Tutor：禁止 ✗</text>
+<line x1="366" y1="710" x2="616" y2="710" stroke="#2563eb" stroke-opacity="0.25" stroke-width="1"/>
+<text x="366" y="734" class="h">训练手段</text>
+<text x="366" y="756" class="ts">• SFT：真实 u 作下一句目标</text>
+<text x="366" y="776" class="ts">• 可选 u ≻ û 的 DPO 校正</text>
+<text x="366" y="796" class="ts">• 用真实回复修正状态 z</text>
+<text x="366" y="816" class="ts">• 更新画像 / 状态对齐</text>
+<text x="366" y="836" class="ts">• 可选：真实偏好轻量更 Tutor</text>
+  <rect x="648" y="580" width="280" height="280" rx="10" fill="#fff7ed" stroke="#ea580c" stroke-width="1.5"/>
+<rect x="648" y="580" width="280" height="42" rx="10" fill="#ea580c"/>
+<rect x="648" y="608" width="280" height="14" fill="#ea580c"/>
+<text x="788" y="606" text-anchor="middle" class="tw">Case 3　d 高 · a = −</text>
+<text x="662" y="648" class="h">诊断：Sim–User 错位 + 策略差</text>
+<text x="662" y="672" class="ts">主更新：先 Sim，再 Tutor</text>
+<text x="662" y="696" class="ts">自博弈：仅校准后 ⏳</text>
+<line x1="662" y1="710" x2="912" y2="710" stroke="#ea580c" stroke-opacity="0.25" stroke-width="1"/>
+<text x="662" y="734" class="h">训练手段（校准协议）</text>
+<text x="662" y="756" class="ts">• I 离线反思写入记忆 M</text>
+<text x="662" y="776" class="ts">• II 有限主动提问（预算 k）</text>
+<text x="662" y="796" class="ts">• III 高权重校准 Sim（SFT/DPO）</text>
+<text x="662" y="816" class="ts">• IV d 回落后再开自博弈</text>
+<text x="662" y="836" class="ts">• 真实负反馈并入 Tutor 偏好</text>
+  <rect x="944" y="580" width="280" height="280" rx="10" fill="#f0fdf4" stroke="#16a34a" stroke-width="1.5"/>
+<rect x="944" y="580" width="280" height="42" rx="10" fill="#16a34a"/>
+<rect x="944" y="608" width="280" height="14" fill="#16a34a"/>
+<text x="1084" y="606" text-anchor="middle" class="tw">Case 4　d 低 · a = +</text>
+<text x="958" y="648" class="h">诊断：对齐且满意</text>
+<text x="958" y="672" class="ts">主更新：轻量巩固 / 跳过</text>
+<text x="958" y="696" class="ts">自博弈训 Tutor：通常否</text>
+<line x1="958" y1="710" x2="1208" y2="710" stroke="#16a34a" stroke-opacity="0.25" stroke-width="1"/>
+<text x="958" y="734" class="h">训练手段</text>
+<text x="958" y="756" class="ts">• 用 u 轻微更新状态 z</text>
+<text x="958" y="776" class="ts">• 可选：弱正例极低频 KTO</text>
+<text x="958" y="796" class="ts">• 不触发大规模自博弈</text>
+<text x="958" y="816" class="ts">• 避免过拟合局部偏好</text>
+<text x="958" y="836" class="ts">• 保持门控与低学习率</text>
+
+  <text x="640" y="908" text-anchor="middle" class="subtitle">原则：先校准模拟器，再自博弈训 Tutor · 非对称更新 · 学习相关奖励</text>
+</svg>
